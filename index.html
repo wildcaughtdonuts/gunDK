@@ -1,1 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>건축물 조회 시스템</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 
+<body>
+    <h2>건축물 정보 조회 (MVP)</h2>
+
+    <div class="search-box">
+        <label>
+            시군구코드:
+            <input id="sigungu" type="text" placeholder="예: 11440">
+        </label>
+
+        <label>
+            법정동코드:
+            <input id="bjdong" type="text" placeholder="예: 10100">
+        </label>
+
+        <label>
+            본번:
+            <input id="bun" type="text" placeholder="예: 0012">
+        </label>
+
+        <label>
+            부번:
+            <input id="ji" type="text" placeholder="예: 0000">
+        </label>
+
+        <button id="btnSearch">조회하기</button>
+    </div>
+
+    <hr>
+
+    <div id="result"></div>
+
+    <script src="dk.js"></script>
+</body>
+</html>

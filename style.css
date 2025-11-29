@@ -1,0 +1,33 @@
+/* style.css */
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.search-box {
+    margin-bottom: 20px;
+}
+
+.search-box label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+input {
+    padding: 5px;
+    margin-left: 5px;
+}
+
+button {
+    padding: 7px 14px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.result-card {
+    padding: 15px;
+    background: #fafafa;
+    border: 1px solid #ddd;
+}
